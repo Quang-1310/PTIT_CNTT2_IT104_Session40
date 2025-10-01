@@ -1,0 +1,51 @@
+{
+  "category": [
+    {
+      "id": "1",
+      "name": "Công nghệ",
+      "description": "Danh mục các sản phẩm liên quan đến công nghệ",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Thời trang",
+      "description": "Danh mục các sản phẩm quần áo, phụ kiện",
+      "status": "inactive"
+    },
+    {
+      "id": "dd6d1598-f051-406b-9dda-0fb440f62216",
+      "name": "công nghiệp",
+      "description": "Danh mục các sản phẩm về công nghiệp",
+      "status": "active"
+    }
+  ],
+  "product": [
+    {
+      "id": "p1",
+      "code": "SP001",
+      "name": "Laptop Dell XPS 13",
+      "category": "Công nghệ",
+      "price": 25000000,
+      "image": "https://lados.vn/wp-content/uploads/2024/12/1-NAU-LD9202.jpg",
+      "status": "active"
+    },
+    {
+      "id": "p2",
+      "code": "SP002",
+      "name": "Áo thun nam",
+      "category": "Thời trang",
+      "price": 250000,
+      "image": "https://lados.vn/wp-content/uploads/2024/12/1-NAU-LD9202.jpg",
+      "status": "inactive"
+    },
+    {
+      "id": "p3",
+      "code": "SP003",
+      "name": "Sách học React",
+      "category": "Sách",
+      "price": 150000,
+      "image": "https://res.cloudinary.com/dq3ocm9yl/image/upload/v1759287170/vg8fbhbmbgw6pifp1z2l.png",
+      "status": "active"
+    }
+  ]
+}
